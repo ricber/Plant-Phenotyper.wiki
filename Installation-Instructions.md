@@ -1,4 +1,3 @@
-#Installation Instructions
 Here you will find all the passages you have to follow to have the system working on your own PC.
 
 ## Operating System installation
