@@ -13,7 +13,10 @@ Note: **Desktop Install** version is enough for our purposes.
 Now is time to install all the ROS software to interact with the sensors, namely, the Intel Realsense cameras, the Sick LiDAR sensors, the STM IMU and the Trimble GPS. More details in the following.
 
 ### Intel Realsense drivers and libraries
-Here you are going to install the software to interact with RealSense cameras, namely, the D435, D435i and the T265.
+Here we are going to install the software to interact with RealSense cameras, namely, the D435, D435i and the T265.
 First you need to install the RealSense SDK library, then you will install the ROS wrapper for that library. 
+You can find the installation instructions [here](https://github.com/IntelRealSense/realsense-ros).
 
 Note: Install the optional librealsense2-dev and librealsense2-dbg packages during RealSense SDK Installation process.
+
+#### Work in progress...
