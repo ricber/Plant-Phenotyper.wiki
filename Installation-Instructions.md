@@ -22,6 +22,6 @@ Note: Install the optional librealsense2-dev and librealsense2-dbg packages duri
 ### Sick LMS100 LiDAR sensor driver
 It's time to make the 2D LiDAR sensor working! You can download and install the ROS driver following [these instructions](http://wiki.ros.org/LMS1xx).
 
-Note: remember to put your LiDAR's IP address ;)
+Note: remember to put your LiDAR's IP address in the launch file ;)
 
 #### Work in progress...
