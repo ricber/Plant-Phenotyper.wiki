@@ -20,6 +20,6 @@ You can find the installation instructions [here](https://github.com/IntelRealSe
 Note: Install the optional librealsense2-dev and librealsense2-dbg packages during RealSense SDK Installation process.
 
 ### Sick LMS100 LiDAR sensor driver
-It's time to make the 2D LiDAR sensor working! You can download and install the ROS driver following [these instructions](http://wiki.ros.org/LMS1xx)
+It's time to make the 2D LiDAR sensor working! You can download and install the ROS driver following [these instructions](http://wiki.ros.org/LMS1xx).
 
 #### Work in progress...
